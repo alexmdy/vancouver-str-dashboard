@@ -1,0 +1,6 @@
+\copy units FROM 'C:/Users/Alex/Desktop/vancouver-str-dashboard/data/units.csv' WITH (FORMAT csv, HEADER true)
+\copy comparables FROM 'C:/Users/Alex/Desktop/vancouver-str-dashboard/data/comparables.csv' WITH (FORMAT csv, HEADER true)
+\copy area_costs FROM 'C:/Users/Alex/Desktop/DJ26/datajam2026/outputs/acquisition_cost_by_area.csv' WITH (FORMAT csv, HEADER true)
+\copy seasonality FROM 'C:/Users/Alex/Desktop/DJ26/datajam2026/outputs/seasonality_monthly.csv' WITH (FORMAT csv, HEADER true)
+\copy sims (noi, capital, yield) FROM 'C:/Users/Alex/Desktop/DJ26/datajam2026/outputs/portfolio_sims_recommended.csv' WITH (FORMAT csv, HEADER true)
+\copy sensitivity FROM 'C:/Users/Alex/Desktop/DJ26/datajam2026/outputs/sensitivity.csv' WITH (FORMAT csv, HEADER true)
